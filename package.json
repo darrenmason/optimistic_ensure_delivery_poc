@@ -1,0 +1,14 @@
+{
+  "name": "optimistic-ensure-delivery-poc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo POC for optimistic UI + ensure-delivery requests on tab close.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+

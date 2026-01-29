@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Optimistic Delivery POC</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Optimistic UI + Ensure Delivery</h1>
+        <p class="subtitle">
+          Click the heart, then close or refresh the tab. The app will still try
+          to sync your action.
+        </p>
+      </header>
+
+      <section class="card">
+        <div class="item">
+          <div>
+            <h2>Demo Item</h2>
+            <label class="muted" for="item-select">Choose item</label>
+            <select id="item-select" class="select"></select>
+            <p class="muted">Item id: <span id="item-id"></span></p>
+          </div>
+          <button id="favorite-btn" class="favorite" type="button">
+            ♡ Favorite
+          </button>
+        </div>
+
+        <div class="status">
+          <p><strong>Status:</strong> <span id="status-text">Idle</span></p>
+          <p><strong>Last confirmed:</strong> <span id="confirmed-text">No</span></p>
+          <p><strong>Pending queue:</strong> <span id="queue-text">0</span></p>
+        </div>
+      </section>
+
+      <section class="card details">
+        <h3>What this demo shows</h3>
+        <ul>
+          <li>Optimistic UI updates for instant feedback.</li>
+          <li>Debounced requests to avoid double writes.</li>
+          <li>Idempotent transaction ids on the backend.</li>
+          <li>Queue persistence + sendBeacon/keepalive on tab close.</li>
+        </ul>
+      </section>
+
+      <div id="toast" class="toast" aria-live="polite"></div>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
